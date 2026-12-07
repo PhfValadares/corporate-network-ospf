@@ -43,6 +43,7 @@ Os resultados individuais de cada roteador estão documentados no diretório `re
 
 ## Estrutura do repositório 
 
+
 ```text
 rede-corporativa-ospf/
 │
