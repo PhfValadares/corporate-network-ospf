@@ -1,4 +1,3 @@
-# corporate-network-ospf
 # Corporate Network Infrastructure with OSPF
 
 ## Project Overview
