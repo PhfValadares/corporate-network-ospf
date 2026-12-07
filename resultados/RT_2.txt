@@ -1,0 +1,41 @@
+# Resultados de Validação — RT_2
+
+## 1. Vizinhança OSPF
+
+Comando executado:
+
+```text
+show ip ospf neighbor
+```
+
+Resultado:
+
+```text
+Neighbor ID     Pri   State       Dead Time   Address       Interface
+1.1.1.1           1   FULL/BDR    00:00:38    172.16.1.5    GigabitEthernet0/0
+3.3.3.3           1   FULL/DR     00:00:38    172.16.1.10   GigabitEthernet0/1
+```
+
+**Análise:** O RT_2 estabeleceu adjacências OSPF com os roteadores RT_1 e RT_3. Ambos aparecem no estado FULL.
+
+## 2. Tabela de roteamento
+
+Comando executado:
+
+```text
+show ip route
+```
+
+**Análise:** A tabela de roteamento apresentou redes diretamente conectadas (C), endereços locais (L) e rotas aprendidas dinamicamente pelo OSPF (O).
+
+Foram identificadas rotas OSPF para as redes:
+
+- 172.16.1.0/30
+- 192.168.1.0/24
+- 192.168.2.0/28
+
+Também foram identificados caminhos OSPF para a rede 172.16.1.0/30 por meio dos dois vizinhos.
+
+## 3. Conclusão
+
+Os resultados demonstram que o RT_2 estabeleceu adjacências OSPF com os outros dois roteadores e aprendeu rotas remotas dinamicamente, permitindo a troca de informações de roteamento na infraestrutura corporativa.
