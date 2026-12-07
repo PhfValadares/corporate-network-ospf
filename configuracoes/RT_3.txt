@@ -1,0 +1,31 @@
+# Configuração do Roteador RT_3
+
+## Identificação
+- Equipamento: Cisco 2911
+- Hostname: RT_3
+- Protocolo de roteamento: OSPF
+- Processo OSPF: 1
+- Router ID: 3.3.3.3
+- Área OSPF: 0
+
+## Interfaces
+
+| Interface | Endereço IPv4 | Máscara |
+|---|---|---|
+| GigabitEthernet0/0 | 172.16.1.10 | 255.255.255.252 |
+| GigabitEthernet0/1 | 172.16.1.2 | 255.255.255.252 |
+| GigabitEthernet0/2 | 192.168.2.1 | 255.255.255.240 |
+
+## Configuração OSPF
+
+```text
+router ospf 1
+ router-id 3.3.3.3
+ log-adjacency-changes
+ network 172.16.1.8 0.0.0.3 area 0
+ network 172.16.1.0 0.0.0.3 area 0
+ network 192.168.2.0 0.0.0.15 area 0
+```
+
+## Observação
+O RT_3 participa da área 0 do OSPF e anuncia suas duas redes de interligação com os demais roteadores, além da rede local 192.168.2.0/28, onde está localizada a infraestrutura de servidores.
