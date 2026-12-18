@@ -1,14 +1,14 @@
-# Resultados de Validação — RT_3
+# Validation Results — RT_3
 
-## 1. Vizinhança OSPF
+## 1. OSPF Neighbors
 
-Comando executado:
+Command executed:
 
 ```text
 show ip ospf neighbor
 ```
 
-Resultado:
+Result:
 
 ```text
 Neighbor ID     Pri   State       Dead Time   Address       Interface
@@ -16,26 +16,26 @@ Neighbor ID     Pri   State       Dead Time   Address       Interface
 1.1.1.1           1   FULL/BDR    00:00:35    172.16.1.1    GigabitEthernet0/1
 ```
 
-**Análise:** O RT_3 estabeleceu adjacências OSPF com os roteadores RT_1 e RT_2. Ambos aparecem no estado FULL.
+**Analysis:** RT_3 established OSPF adjacencies with routers RT_1 and RT_2. Both appear in the FULL state.
 
-## 2. Tabela de roteamento
+## 2. Routing Table
 
-Comando executado:
+Command executed:
 
 ```text
 show ip route
 ```
 
-**Análise:** A tabela de roteamento apresentou redes diretamente conectadas (C), endereços locais (L) e rotas aprendidas dinamicamente pelo OSPF (O).
+**Analysis:** The routing table showed directly connected networks (C), local addresses (L), and routes learned dynamically through OSPF (O).
 
-Foram identificadas rotas OSPF para as redes:
+OSPF routes were identified for the following networks:
 
 - 172.16.1.4/30
 - 192.168.1.0/24
 - 192.168.3.0/28
 
-Também foram identificados dois caminhos OSPF para a rede 172.16.1.4/30, por meio dos outros roteadores.
+Two OSPF paths to the 172.16.1.4/30 network, through the other routers, were also identified.
 
-## 3. Conclusão
+## 3. Conclusion
 
-Os resultados demonstram que o RT_3 estabeleceu adjacências OSPF com os outros dois roteadores e aprendeu rotas remotas dinamicamente, confirmando a troca de informações de roteamento na infraestrutura corporativa.
+The results show that RT_3 established OSPF neighborships with the other two routers and learned remote routes dynamically, confirming the exchange of routing information in the corporate infrastructure.

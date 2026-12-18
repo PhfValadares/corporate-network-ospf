@@ -1,14 +1,14 @@
-# Resultados de Validação — RT_1
+# Validation Results — RT_1
 
-## 1. Vizinhança OSPF
+## 1. OSPF Neighbors
 
-Comando executado:
+Command executed:
 
 ```text
 show ip ospf neighbor
 ```
 
-Resultado:
+Result:
 
 ```text
 Neighbor ID     Pri   State       Dead Time   Address       Interface
@@ -16,22 +16,22 @@ Neighbor ID     Pri   State       Dead Time   Address       Interface
 2.2.2.2           1   FULL/DR     00:00:37    172.16.1.6    GigabitEthernet0/0
 ```
 
-**Análise:** O RT_1 estabeleceu adjacências OSPF com os roteadores RT_2 e RT_3. Ambos aparecem no estado FULL.
+**Analysis:** RT_1 established OSPF adjacencies with routers RT_2 and RT_3. Both appear in the FULL state.
 
-## 2. Tabela de roteamento
+## 2. Routing Table
 
-Comando executado:
+Command executed:
 
 ```text
 show ip route
 ```
 
-**Análise:** A tabela de roteamento apresentou redes diretamente conectadas (C), endereços locais (L) e rotas aprendidas dinamicamente pelo OSPF (O).
+**Analysis:** The routing table showed directly connected networks (C), local addresses (L), and routes learned dynamically through OSPF (O).
 
-Foram identificadas rotas OSPF para as redes:
+OSPF routes were identified for the following networks:
 
 - 172.16.1.8/30
 - 192.168.2.0/28
 - 192.168.3.0/28
 
-**Conclusão:** Os resultados demonstram que o RT_1 estabeleceu vizinhanças OSPF com os outros dois roteadores e aprendeu rotas remotas dinamicamente.
+**Conclusion:** The results show that RT_1 established OSPF neighborships with the other two routers and learned remote routes dynamically.

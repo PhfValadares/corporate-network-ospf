@@ -1,12 +1,12 @@
-# Resultados e Validação da Rede
+# Network Results and Validation
 
-Esta pasta reúne os resultados dos testes realizados na infraestrutura de rede corporativa desenvolvida no Cisco Packet Tracer.
+This folder contains the results of the tests performed on the corporate network infrastructure developed in Cisco Packet Tracer.
 
-Os testes têm como objetivo verificar:
+The tests aim to verify:
 
-- Formação de adjacências entre os três roteadores por meio do protocolo OSPF.
-- Estado das vizinhanças OSPF.
-- Aprendizado dinâmico de rotas entre as redes.
-- Presença de rotas conectadas e rotas aprendidas via OSPF nas tabelas de roteamento.
+- Formation of adjacencies between the three routers through the OSPF protocol.
+- State of the OSPF neighbors.
+- Dynamic learning of routes between the networks.
+- Presence of connected routes and routes learned via OSPF in the routing tables.
 
-Os resultados são documentados por meio dos comandos `show ip ospf neighbor` e `show ip route`.
+The results are documented using the `show ip ospf neighbor` and `show ip route` commands.

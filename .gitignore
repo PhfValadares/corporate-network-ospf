@@ -1,14 +1,14 @@
-# Arquivos do macOS
+# macOS files
 .DS_Store
 .AppleDouble
 ._*
 
-# Arquivos temporários
+# Temporary files
 *.tmp
 *.log
 *.bak
 *~
 
-# Configurações de editores
+# Editor settings
 .vscode/
 .idea/

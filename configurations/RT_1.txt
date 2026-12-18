@@ -1,22 +1,23 @@
-# Configuração do Roteador RT_1
+# Router RT_1 Configuration
 
-## Identificação
-- Equipamento: Cisco 2911
+## Identification
+
+- Device: Cisco 2911
 - Hostname: RT_1
-- Protocolo de roteamento: OSPF
-- Processo OSPF: 1
+- Routing protocol: OSPF
+- OSPF process: 1
 - Router ID: 1.1.1.1
-- Área OSPF: 0
+- OSPF area: 0
 
 ## Interfaces
 
-| Interface | Endereço IPv4 | Máscara |
+| Interface | IPv4 address | Subnet mask |
 |---|---|---|
 | GigabitEthernet0/0 | 172.16.1.5 | 255.255.255.252 |
 | GigabitEthernet0/1 | 172.16.1.1 | 255.255.255.252 |
 | GigabitEthernet0/2 | 192.168.1.1 | 255.255.255.0 |
 
-## Configuração OSPF
+## OSPF Configuration
 
 ```text
 router ospf 1
@@ -27,12 +28,13 @@ router ospf 1
  network 192.168.1.0 0.0.0.255 area 0
 ```
 
-## Serviço DHCP Relay
+## DHCP Relay Service
 
 ```text
 interface GigabitEthernet0/2
  ip helper-address 192.168.2.3
 ```
 
-## Observação
-A interface GigabitEthernet0/2 utiliza o comando `ip helper-address` para encaminhar solicitações DHCP ao servidor localizado no endereço 192.168.2.3.
+## Note
+
+The GigabitEthernet0/2 interface uses the `ip helper-address` command to forward DHCP requests to the server located at address 192.168.2.3.

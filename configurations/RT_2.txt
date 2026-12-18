@@ -1,22 +1,23 @@
-# Configuração do Roteador RT_2
+# Router RT_2 Configuration
 
-## Identificação
-- Equipamento: Cisco 2911
+## Identification
+
+- Device: Cisco 2911
 - Hostname: RT_2
-- Protocolo de roteamento: OSPF
-- Processo OSPF: 1
+- Routing protocol: OSPF
+- OSPF process: 1
 - Router ID: 2.2.2.2
-- Área OSPF: 0
+- OSPF area: 0
 
 ## Interfaces
 
-| Interface | Endereço IPv4 | Máscara |
+| Interface | IPv4 address | Subnet mask |
 |---|---|---|
 | GigabitEthernet0/0 | 172.16.1.6 | 255.255.255.252 |
 | GigabitEthernet0/1 | 172.16.1.9 | 255.255.255.252 |
 | GigabitEthernet0/2 | 192.168.3.1 | 255.255.255.240 |
 
-## Configuração OSPF
+## OSPF Configuration
 
 ```text
 router ospf 1
@@ -27,5 +28,6 @@ router ospf 1
  network 192.168.3.0 0.0.0.15 area 0
 ```
 
-## Observação
-O RT_2 participa da área 0 do OSPF e anuncia suas duas redes de interligação com os demais roteadores, além da rede local 192.168.3.0/28.
+## Note
+
+RT_2 participates in OSPF area 0 and advertises its two interconnection networks with the other routers, in addition to the local network 192.168.3.0/28.

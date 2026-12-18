@@ -14,7 +14,7 @@ OSPF was used to enable dynamic neighbor discovery, the exchange of routing info
 
 The network uses three Cisco 2911 routers organized in a triangular topology, with point-to-point links and local networks distributed among the devices.
 
-The topology image is available in the `evidencias/` directory.
+The topology image is available in the `evidence/` directory.
 
 ## Technologies and concepts used
 
@@ -39,24 +39,24 @@ The recorded results show that the three routers established OSPF adjacencies in
 
 The routing tables also show routes learned dynamically through OSPF, demonstrating the exchange of routing information among the devices.
 
-The individual results for each router are documented in the `resultados/` directory.
+The individual results for each router are documented in the `results/` directory.
 
 ## Repository structure
 
 ```
 corporate-network-ospf/
 |
-|-- configuracoes/
+|-- configurations/
 |   |-- README.md
 |   |-- RT_1.txt
 |   |-- RT_2.txt
 |   `-- RT_3.txt
 |
-|-- evidencias/
+|-- evidence/
 |   |-- README.md
-|   `-- topologia.png
+|   `-- topology.png
 |
-|-- resultados/
+|-- results/
 |   |-- README.md
 |   |-- RT_1.txt
 |   |-- RT_2.txt
@@ -64,12 +64,12 @@ corporate-network-ospf/
 |
 |-- .gitignore
 |-- README.md
-`-- rede-corporativa-ospf.pkt
+`-- corporate-network-ospf.pkt
 ```
 
 ## How to view the project
 
-1. Download the `rede-corporativa-ospf.pkt` file available in this repository.
+1. Download the `corporate-network-ospf.pkt` file available in this repository.
 2. Open Cisco Packet Tracer.
 3. Open the downloaded file.
 4. Explore the topology, devices, and network infrastructure configurations.

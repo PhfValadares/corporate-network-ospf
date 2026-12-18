@@ -1,1 +1,1 @@
-Esta pasta reúne as evidências visuais do projeto, incluindo a captura de tela da topologia de rede desenvolvida no Cisco Packet Tracer.
+This folder contains the project's visual evidence, including a screenshot of the network topology developed in Cisco Packet Tracer.

@@ -1,1 +1,1 @@
-Esta pasta reúne os arquivos de configuração dos três roteadores da infraestrutura de rede corporativa, incluindo as configurações do protocolo OSPF.
+This folder contains the configuration files for the three routers in the corporate network infrastructure, including the OSPF protocol configurations.
