@@ -1,82 +1,81 @@
-# Infraestrutura de Rede Corporativa com OSPF
+# Corporate Network Infrastructure with OSPF
 
-## Visão geral do projeto
+## Project overview
 
-Este projeto consiste na implementação de uma infraestrutura de rede corporativa utilizando o Cisco Packet Tracer, com três roteadores Cisco 2911 interligados por meio de uma topologia triangular e configurados com o protocolo de roteamento dinâmico OSPF (*Open Shortest Path First*).
+This project implements a corporate network infrastructure in Cisco Packet Tracer, with three Cisco 2911 routers connected in a triangular topology and configured with the OSPF (*Open Shortest Path First*) dynamic routing protocol.
 
-A infraestrutura contempla endereçamento IPv4, segmentação de redes, enlaces ponto a ponto e diferentes segmentos de rede, incluindo redes destinadas ao Help Desk, servidores e equipe de TI, além de uma infraestrutura sem fio.
+The infrastructure includes IPv4 addressing, network segmentation, point-to-point links, and different network segments, including networks for the Help Desk, servers, and the IT team, as well as a wireless infrastructure.
 
-Também foram configurados serviços de rede como DHCP, DNS, WEB e FTP.
+Network services such as DHCP, DNS, web, and FTP were also configured.
 
-O protocolo OSPF foi utilizado para permitir a descoberta dinâmica de vizinhos, a troca de informações de roteamento e a atualização das tabelas de roteamento entre os roteadores.
+OSPF was used to enable dynamic neighbor discovery, the exchange of routing information, and routing table updates among the routers.
 
-## Topologia da rede
+## Network topology
 
-A rede utiliza três roteadores Cisco 2911 organizados em uma topologia triangular, com enlaces ponto a ponto e redes locais distribuídas entre os equipamentos.
+The network uses three Cisco 2911 routers organized in a triangular topology, with point-to-point links and local networks distributed among the devices.
 
-A imagem da topologia está disponível no diretório `evidências/`.
+The topology image is available in the `evidencias/` directory.
 
-## Tecnologias e conceitos utilizados
+## Technologies and concepts used
 
 - Cisco Packet Tracer
-- Roteadores Cisco 2911
-- Protocolo de roteamento dinâmico OSPF
-- Endereçamento IPv4 e subnetting
-- Máscaras de sub-rede e endereços de rede
-- Enlaces ponto a ponto
-- Redes LAN e WLAN
-- Serviços DHCP, DNS, WEB e FTP
-- Configuração e validação de roteadores Cisco IOS
+- Cisco 2911 routers
+- OSPF dynamic routing protocol
+- IPv4 addressing and subnetting
+- Subnet masks and network addresses
+- Point-to-point links
+- LAN and WLAN networks
+- DHCP, DNS, web, and FTP services
+- Cisco IOS router configuration and validation
 
-## Validação do OSPF
+## OSPF validation
 
-A validação do protocolo de roteamento foi realizada por meio dos seguintes comandos do Cisco IOS:
+The routing protocol was validated using the following Cisco IOS commands:
 
 - `show ip ospf neighbor`
 - `show ip route`
 
-Os resultados registrados demonstram que os três roteadores estabeleceram adjacências OSPF no estado `FULL`, identificando seus respectivos vizinhos.
+The recorded results show that the three routers established OSPF adjacencies in the `FULL` state, identifying their respective neighbors.
 
-As tabelas de roteamento também apresentam rotas aprendidas dinamicamente por meio do OSPF, demonstrando a troca de informações de roteamento entre os equipamentos.
+The routing tables also show routes learned dynamically through OSPF, demonstrating the exchange of routing information among the devices.
 
-Os resultados individuais de cada roteador estão documentados no diretório `resultados/`.
+The individual results for each router are documented in the `resultados/` directory.
 
-## Estrutura Repositório
+## Repository structure
 
-
-```text
-rede-corporativa-ospf/
-│
-├── configuracoes/
-│   ├── README.md
-│   ├── RT_1.txt
-│   ├── RT_2.txt
-│   └── RT_3.txt
-│
-├── evidências/
-│   ├── README.md
-│   └── topologia.png
-│
-├── resultados/
-│   ├── README.md
-│   ├── RT_1.txt
-│   ├── RT_2.txt
-│   └── RT_3.txt
-│
-├── .gitignore
-├── README.md
-└── rede-corporativa-ospf.pkt
+```
+corporate-network-ospf/
+|
+|-- configuracoes/
+|   |-- README.md
+|   |-- RT_1.txt
+|   |-- RT_2.txt
+|   `-- RT_3.txt
+|
+|-- evidencias/
+|   |-- README.md
+|   `-- topologia.png
+|
+|-- resultados/
+|   |-- README.md
+|   |-- RT_1.txt
+|   |-- RT_2.txt
+|   `-- RT_3.txt
+|
+|-- .gitignore
+|-- README.md
+`-- rede-corportiva-ospf.pkt
 ```
 
-## Como visualizar o projeto
+## How to view the project
 
-1. Baixe o arquivo `rede-corporativa-ospf.pkt` disponível neste repositório.
-2. Abra o Cisco Packet Tracer.
-3. Acesse o arquivo baixado.
-4. Explore a topologia, os dispositivos e as configurações da infraestrutura de rede.
+1. Download the `rede-corportiva-ospf.pkt` file available in this repository.
+2. Open Cisco Packet Tracer.
+3. Open the downloaded file.
+4. Explore the topology, devices, and network infrastructure configurations.
 
-## Contexto acadêmico
+## Academic context
 
-Projeto acadêmico desenvolvido como atividade prática de estudo de redes de computadores, com foco na configuração de roteadores, endereçamento IPv4, roteamento dinâmico e documentação de uma infraestrutura corporativa.
+This academic project was developed as a hands-on computer networking study activity, focusing on router configuration, IPv4 addressing, dynamic routing, and documentation of a corporate infrastructure.
 
-**Observação:** A implementação foi desenvolvida com base em uma referência externa utilizada como guia de estudo. Os devidos créditos à fonte original devem ser incluídos quando identificáveis.
+**Note:** This project was developed as a study practice based on a video tutorial on building and configuring an OSPF network in Cisco Packet Tracer. This repository documents the implementation and validation performed during that practice.
