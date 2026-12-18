@@ -64,12 +64,12 @@ corporate-network-ospf/
 |
 |-- .gitignore
 |-- README.md
-`-- rede-corportiva-ospf.pkt
+`-- rede-corporativa-ospf.pkt
 ```
 
 ## How to view the project
 
-1. Download the `rede-corportiva-ospf.pkt` file available in this repository.
+1. Download the `rede-corporativa-ospf.pkt` file available in this repository.
 2. Open Cisco Packet Tracer.
 3. Open the downloaded file.
 4. Explore the topology, devices, and network infrastructure configurations.
