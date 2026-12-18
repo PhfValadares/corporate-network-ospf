@@ -79,3 +79,7 @@ corporate-network-ospf/
 This academic project was developed as a hands-on computer networking study activity, focusing on router configuration, IPv4 addressing, dynamic routing, and documentation of a corporate infrastructure.
 
 **Note:** This project was developed as a study practice based on a video tutorial on building and configuring an OSPF network in Cisco Packet Tracer. This repository documents the implementation and validation performed during that practice.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
